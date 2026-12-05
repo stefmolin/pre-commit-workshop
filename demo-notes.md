@@ -139,7 +139,7 @@ Run the demos in VS Code for the combined view of the file contents and the term
 2. Copy and paste the solution there.
 3. Commit the changes.
 
-### Test the hook
+### Exercise 2.5 solution
 
 1. Commit the changes if not already done so.
 2. Create a new file that has a name that is too short: `touch x.py`.
