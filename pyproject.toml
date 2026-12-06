@@ -5,7 +5,7 @@ authors = [{ name = "Stefanie Molin", email = "email@example.com" }]
 description = "Validates that filenames meet criteria."
 readme = "README.md"
 
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 
 scripts.validate-filename = "filename_validation.cli:main"
