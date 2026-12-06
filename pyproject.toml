@@ -5,7 +5,7 @@ authors = [{name = "TODO", email = "TODO@TODO"},]
 description = "A pre-commit hook created during the workshop."
 readme = "README.md"
 
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []  # TODO: declare any dependencies
 
 # TODO: update `your-script-name` with the name of your choice
